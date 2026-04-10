@@ -1,6 +1,36 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hey%20There!%20I'm%20Vivek%20👋&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Mobile%20App%20Developer%20%7C%20Flutter%20%26%20Firebase%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d9ff"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="900" height="180" fill="url(#bg)" rx="12"/>
+  <!-- Wave top -->
+  <path d="M0,60 C150,20 300,100 450,60 C600,20 750,100 900,60 L900,0 L0,0 Z" fill="#00d9ff" opacity="0.06"/>
+  <!-- Wave bottom -->
+  <path d="M0,140 C200,110 400,170 600,140 C750,115 850,155 900,140 L900,180 L0,180 Z" fill="#a855f7" opacity="0.07"/>
+  <!-- Dots decoration -->
+  <circle cx="60" cy="50" r="3" fill="#00d9ff" opacity="0.4"/>
+  <circle cx="100" cy="90" r="2" fill="#a855f7" opacity="0.4"/>
+  <circle cx="840" cy="55" r="3" fill="#a855f7" opacity="0.4"/>
+  <circle cx="800" cy="120" r="2" fill="#00d9ff" opacity="0.4"/>
+  <circle cx="450" cy="25" r="2" fill="#00d9ff" opacity="0.3"/>
+  <!-- Main heading -->
+  <text x="450" y="82" font-family="'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" fill="url(#txt)" text-anchor="middle" letter-spacing="1">Hey There! I'm Vivek 👋</text>
+  <!-- Subtitle -->
+  <text x="450" y="122" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#94a3b8" text-anchor="middle" letter-spacing="0.5">Mobile App Developer  ·  Flutter &amp; Firebase Enthusiast</text>
+  <!-- Bottom line accent -->
+  <rect x="350" y="145" width="200" height="2" rx="1" fill="url(#txt)" opacity="0.5"/>
+</svg>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=600&lines=Flutter+Developer+%F0%9F%93%B1;Firebase+Enthusiast+%F0%9F%94%A5;Mobile+App+Architect+%F0%9F%8F%97%EF%B8%8F;Problem+Solver+%F0%9F%A7%A0;Clean+Code+Advocate+%E2%9C%A8)](https://git.io/typing-svg)
 
@@ -311,6 +341,23 @@ Together? I build things that actually matter. 🔥
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Thanks%20for%20visiting!%20⭐%20Star%20some%20repos!&fontSize=18&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="100%">
+  <defs>
+    <linearGradient id="footerbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    <linearGradient id="footertxt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d9ff"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="100" fill="url(#footerbg)" rx="12"/>
+  <path d="M0,30 C200,0 400,60 600,30 C750,5 850,45 900,30 L900,0 L0,0 Z" fill="#00d9ff" opacity="0.05"/>
+  <path d="M0,70 C150,50 350,90 550,65 C700,45 800,80 900,65 L900,100 L0,100 Z" fill="#a855f7" opacity="0.06"/>
+  <text x="450" y="48" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="url(#footertxt)" text-anchor="middle" letter-spacing="0.5">Thanks for visiting! ⭐ Drop a star if you like what you see!</text>
+  <text x="450" y="72" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">Built with 💙 Flutter &amp; 🔥 Firebase — Vivek</text>
+</svg>
 
 </div>
